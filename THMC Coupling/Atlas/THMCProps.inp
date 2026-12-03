@@ -1,0 +1,30 @@
+*******************************************************************
+**  Specification Of Material Properties
+*******************************************************************
+**
+**	UNITS:	Length - meters
+**		Time - sec
+**		Angle - radians
+**		Temperature - Kelvins
+**		Force - Newtons
+**		Stress - Newton/meter^2 = Pa
+**		Mass - kilograms
+**		Density - kg/meter^3
+**		Conductivity - Watt/m-K
+**		Specific Heat - J/m^3-K
+**		Energy - Joules
+**	        Chemical potential - Joules/mole
+**		Fluid content - moles/volume
+**
+*******************************************************************
+**
+** use with the following subroutines:
+**	1) uel_elasticGel.for
+**
+*******************************************************************
+**Gshear	Kbulk	rhos	rhof	Pf0	    Kf     phi0	   kai	     
+3.0e+8,    3.0e+8, 2.67e3,   1e3,    	5.0,	3e9,      0.4,    2.6e-19,	 
+**miu		N_t     b       D_c     k_tT     c_s    c_f     alpha   
+1e-3,	    3.0e12,  0.9,   8.0e-10, 1.4e0,  800,  4202,   5e-5,   
+**alpha_f   alpha_phi   nlSdv     ngSdv
+1.0e-4,     0.4e-4,     7,          11
