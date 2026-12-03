@@ -1,0 +1,28 @@
+*******************************************************************
+**  Specification Of Material Properties
+*******************************************************************
+**
+**	UNITS:	Length - meters
+**		Time - sec
+**		Angle - radians
+**		Temperature - Kelvins
+**		Force - Newtons
+**		Stress - Newton/meter^2 = Pa
+**		Mass - kilograms
+**		Density - kg/meter^3
+**		Conductivity - Watt/m-K
+**		Specific Heat - J/m^3-K
+**		Energy - Joules
+**
+*******************************************************************
+**
+** use with the following subroutines:
+**	1) uel_THMC.for
+**
+*******************************************************************
+**Gshear	Kbulk	rhos	rhof	Pf0	    Kf     phi0	   kai	     
+3.85e+17,    8.3e+17, 2.682e3,  2e3,    	5.0, 3e16,   0.2,    1.0e-10,	 
+**miu		N_t     b       D_c     k_tT     c_s    c_f     alpha   
+1e-3,	    3.0e18,  1.0,   2.0e-1, 1.33e7, 1000,  4000,   1.0e-4,   
+**alpha_f   alpha_phi   nlSdv     ngSdv
+1.0e-4,     0.4e-4,     7,          11
