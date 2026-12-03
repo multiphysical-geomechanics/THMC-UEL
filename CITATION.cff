@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "THMC-UEL: Abaqus user element for coupled thermal-hydraulic-mechanical-chemical processes"
+authors:
+  - family-names: Zhou
+    given-names: Xiang
+  - family-names: Zhang
+    given-names: Yida
+    orcid: "https://orcid.org/0000-0002-1505-6678"
+version: 1.0.0
+license: BSD-3-Clause
+repository-code: "https://github.com/multiphysical-geomechanics/THMC-UEL"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zhou
+      given-names: Xiang
+    - family-names: Zhang
+      given-names: Yida
+      orcid: "https://orcid.org/0000-0002-1505-6678"
+  title: "Implementation and verification of a user-defined element (UEL) for coupled thermal-hydraulic-mechanical-chemical (THMC) processes in saturated geological media"
+  journal: "International Journal for Numerical and Analytical Methods in Geomechanics"
+  volume: 47
+  issue: 11
+  start: 2153
+  end: 2190
+  year: 2023
+  doi: "10.1002/nag.3556"
